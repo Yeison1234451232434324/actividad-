@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Botón JS</title>
+</head>
+<body>
+
+<script>
+    const boton = document.createElement("button");
+    boton.textContent = "Presióname";
+
+    boton.addEventListener("click", () => {
+        alert("Botón creado con JavaScript");
+    });
+
+    document.body.appendChild(boton);
+</script>
+
+</body>
+</html>
